@@ -60,39 +60,22 @@ check because it contains the more recent result.
 
 ## Test Program
 
-The following instructions are used to observe instruction execution and
-data forwarding through the pipeline:
-
-  -------------------------------------------------------------------------------
-  Memory                       PC Hex           Instruction         Expected
-                                                                    result
-  ------------- ----------------- ------------- ------------------- -------------
-  `mem[0]`                 `0x00` `00500293`    `addi x5, x0, 5`    `x5 = 5`
-
-  `mem[1]`                 `0x04` `00300313`    `addi x6, x0, 3`    `x6 = 3`
-
-  `mem[2]`                 `0x08` `006283B3`    `add x7, x5, x6`    `x7 = 8`
-
-  `mem[3]`                 `0x0C` `00002403`    `lw x8, 0(x0)`      `x8` receives
-                                                                    data from
-                                                                    memory
-                                                                    address `0`
-
-  `mem[4]`                 `0x10` `00100493`    `addi x9, x0, 1`    `x9 = 1`
-
-  `mem[5]`                 `0x14` `00940533`    `add x10, x8, x9`   `x10 = 1`
-                                                                    when memory
-                                                                    address `0`
-                                                                    contains `0`
-  -------------------------------------------------------------------------------
+| Memory | PC | Hex | Instruction | Expected Result |
+|---|---|---|---|---|
+| `mem[0]` | `0x00` | `00500293` | `addi x5, x0, 5` | `x5 = 5` |
+| `mem[1]` | `0x04` | `00300313` | `addi x6, x0, 3` | `x6 = 3` |
+| `mem[2]` | `0x08` | `006283B3` | `add x7, x5, x6` | `x7 = 8` |
+| `mem[3]` | `0x0C` | `00002403` | `lw x8, 0(x0)` | `x8` receives data from memory address `0` |
+| `mem[4]` | `0x10` | `00100493` | `addi x9, x0, 1` | `x9 = 1` |
+| `mem[5]` | `0x14` | `00940533` | `add x10, x8, x9` | `x10 = 1` when memory address `0` contains `0` |
 
 ## Expected Register Values
 
-  Register     Value
-  ---------- -------
-  `x5`             5
-  `x6`             3
-  `x7`             8
-  `x8`             0
-  `x9`             1
-  `x10`            1
+| Register | Value |
+|---|---:|
+| `x5` | 5 |
+| `x6` | 3 |
+| `x7` | 8 |
+| `x8` | 0 |
+| `x9` | 1 |
+| `x10` | 1 |
