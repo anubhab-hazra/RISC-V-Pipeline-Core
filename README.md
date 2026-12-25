@@ -82,4 +82,4 @@ check because it contains the more recent result.
 
 ## Pipeline Top Architecture
 
-![RISC-V Pipeline Architecture](Documentation/Pipeline Top Architecture.png)
+![RISC-V-Pipeline-Core](Documentation/Pipeline Top Architecture.png)
