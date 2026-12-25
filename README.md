@@ -79,3 +79,7 @@ check because it contains the more recent result.
 | `x8` | 0 |
 | `x9` | 1 |
 | `x10` | 1 |
+
+## Pipeline Top Architecture
+
+![RISC-V Pipeline Architecture](Documentation/Pipeline Top Architecture.png)
