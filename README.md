@@ -83,3 +83,17 @@ check because it contains the more recent result.
 ## Pipeline Top Architecture
 
 ![RISC-V Pipeline Architecture](Documentation/Pipeline_Top_Architecture.png)
+
+## Tools Used
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+- Visual Studio Code
+
+## Author
+
+**Anubhab Hazra**
+
+M.Tech – VLSI & Embedded Systems  
+Indian Institute of Technology Patna
